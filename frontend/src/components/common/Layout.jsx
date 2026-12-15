@@ -6,13 +6,14 @@ import Footer from './Footer'
 import SiteBackground from './SiteBackground'
 
 const TITLES = {
-  '/': 'vehnicate — get rewarded for every pothole you drive over',
+  '/': 'vehnicate: get rewarded for every pothole you drive over.',
   '/what': 'how it works — vehnicate',
   '/why': 'why we care — vehnicate',
   '/app': 'get the app — vehnicate',
   '/ellar': 'the Ellar — vehnicate',
   '/vmn': 'merchant network — vehnicate',
   '/map': 'road defect map — vehnicate',
+  '/maps': 'road defect map — vehnicate',
   '/contact': 'contact — vehnicate',
   '/waitlist': 'waitlist — vehnicate',
 }
